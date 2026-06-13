@@ -1,0 +1,53 @@
+:root {
+    --main-color: white;
+    --card-color: gray;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: floralwhite;
+}
+
+.portfolio {
+    text-align: center;
+    padding: 50px;
+}
+
+.projects {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 200px;
+    padding: 20px;
+    background-color: var(--card-color);
+    border-radius: 10px;
+    transition: 0.5s;
+    animation: fadeIn 2s ease;
+}
+
+.card:hover {
+    background-color: var(--main-color);
+    color: white;
+    transform: scale(1.1) rotate(5deg);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
